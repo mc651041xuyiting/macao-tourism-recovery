@@ -2,6 +2,8 @@
 
 How far did Macao's visitor arrivals and hotel occupancy recover, how did monthly visitor patterns change, and how closely did arrivals and occupancy move together? This repository presents the analysis from CISC7204 Class D, Team 05, covering January 2017 through December 2025. The personal portfolio focuses on visitor mix and visual communication.
 
+[Open the analysis notebook with saved outputs](Macao_Tourism_Recovery_Aligned.ipynb).
+
 ## Findings
 
 ### RQ1 — Recovery levels and visitor composition
@@ -68,6 +70,16 @@ python scripts/check_rq3_sensitivity.py
 ```
 
 The main script rebuilds 14 PNG figures, Tables 01–17 and a JSON summary. The two regression scripts rebuild Tables 18 and 19. Compare the headline figures against [the annual endpoint table](tables/12_endpoint_2025_vs_2019_annual.csv) and the shares against [annual visitor composition](tables/02_annual_counts_and_composition.csv). Table 18 coefficients use one million visitor trips as the unit, while Table 19 uses 100,000 visitor trips. Occupancy coefficients are expressed in percentage points.
+
+### Run the notebook
+
+After installing the dependencies, start JupyterLab from the repository directory.
+
+```sh
+jupyter lab Macao_Tourism_Recovery_Aligned.ipynb
+```
+
+Select **Restart Kernel and Run All Cells** to execute the analysis in order. The notebook also contains the visitor-composition waterfall, exploratory STL decomposition and presentation figure exports. It uses the included prepared CSVs and the two regression scripts. The uploaded notebook retains the original archive's saved outputs.
 
 ## Credits
 
