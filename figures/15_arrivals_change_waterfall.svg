@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="372" viewBox="0 0 760 372" role="img">
+<title>Same-day gains explain the net increase in visitor arrivals</title>
+<desc>From 2019 to 2025, same-day visits rose by 2.75 million, overnight visits fell by 2.09 million, and total visits rose by 0.66 million.</desc>
+<rect width="760" height="372" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#18283c">
+<text x="36" y="38" font-size="23" font-weight="bold">Same-day gains drove the net increase in arrivals</text>
+<text x="36" y="66" font-size="15">Macao, 2019 to 2025 · change in millions of visits</text>
+<path d="M66 268H690" stroke="#74818d"/>
+<text x="55" y="273" font-size="14" text-anchor="end">0</text>
+<rect x="95" y="98.0" width="110" height="170.0" fill="#176c66"/>
+<text x="150" y="89.0" text-anchor="middle" font-size="17" font-weight="bold">+2.75M</text>
+<text x="150" y="299" text-anchor="middle" font-size="16">Same-day visits</text>
+<path d="M205 98.0H315" stroke="#74818d" stroke-dasharray="5 4"/>
+<rect x="315" y="98.0" width="110" height="129.02524876783644" fill="#a64c21"/>
+<text x="370" y="89.0" text-anchor="middle" font-size="17" font-weight="bold">-2.09M</text>
+<text x="370" y="299" text-anchor="middle" font-size="16">Overnight visits</text>
+<path d="M425 227.02524876783644H535" stroke="#74818d" stroke-dasharray="5 4"/>
+<rect x="535" y="227.02524876783644" width="110" height="40.974751232163555" fill="#253e60"/>
+<text x="590" y="218.02524876783644" text-anchor="middle" font-size="17" font-weight="bold">+0.66M</text>
+<text x="590" y="299" text-anchor="middle" font-size="16">Net change</text>
+<text x="36" y="343" font-size="13" fill="#45576a">Source: DSEC visitor arrivals, annual totals from the notebook endpoint (Table 12).</text>
+</g></svg>

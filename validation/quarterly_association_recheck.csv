@@ -1,0 +1,9 @@
+data,x,y,spearman
+team,events,overnight,0.1188811188811189
+team,events,guests,0.1328671328671329
+team,events,arrivals,0.6713286713286714
+team,participants,overnight,0.5314685314685316
+verified,events,overnight,0.1188811188811189
+verified,events,guests,0.1328671328671329
+verified,events,arrivals,0.6713286713286714
+verified,participants,overnight,0.5384615384615385

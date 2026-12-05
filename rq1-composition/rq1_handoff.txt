@@ -1,0 +1,33 @@
+RQ1 annual visitor composition | Team 05 handoff
+
+Scope: annual endpoint supplement only. Keep the 2017–2019 vs 2023–2025 same-month comparison as the primary analysis.
+
+Generation steps:
+  1. Extract arrivals, same_day and overnight from Table 02 for 2019 and 2025. Validate the two annual rows against the monthly panel (12 unique months per year); confirm the two visitor types sum to total trips.
+  2. For each type, divide the annual trip count by total trips in the same year and multiply by 100; do not average monthly shares. Subtract the unrounded 2019 share from the unrounded 2025 share; round the reported percentages and percentage-point changes to two decimals.
+  3. Compute 2025 minus 2019 in trips and check against Table 12. Export the table and use the exact counts and shares in the English Results.
+  4. Reuse the supplemental Notebook's original Figure 15, a change waterfall with 2019 as the zero-change reference. The figure does not show the two annual totals; the table and Results provide them.
+
+Run from the Team05-Final-Analysis root:
+  py -3.12 rq1-composition/reproduce_rq1_composition.py
+  Or: python rq1-composition/reproduce_rq1_composition.py
+  Standard library only; reads the three source files and both figure formats without modifying them. No plotting or Notebook execution.
+
+Use these files (paths relative to the project root):
+  Table: rq1-composition/rq1_2019_vs_2025_composition.csv
+  Report-ready table, Results and Figure 15 caption: rq1-composition/rq1_results_and_caption.md
+  Figure 15 PNG: figures/15_arrivals_change_waterfall.png
+  Figure 15 SVG: figures/15_arrivals_change_waterfall.svg
+  Reproduction script: rq1-composition/reproduce_rq1_composition.py
+  Earlier rq1_visitor_composition_waterfall.* files are not part of this handoff and are not rebuilt.
+
+Checks: PASS
+  2019: 20,773,482 + 18,632,699 = 39,406,181 trips.
+  2025: 23,524,943 + 16,544,417 = 40,069,360 trips.
+  Change: +2,751,461 − 2,088,282 = +663,179 trips.
+  All six year-by-category counts match across Tables 02 and 12 and the monthly sums (all gaps: 0 trips).
+  All 24 endpoint months are present once and reconcile individually (12 per year; all gaps: 0 trips).
+  Figure 15: +2.75M, -2.09M, +0.66M match the Table 12 changes at chart precision (millions of visits).
+  The script checks the SVG labels and the PNG file signature; the PNG labels were checked visually for handoff.
+
+Inputs: tables/12_endpoint_2025_vs_2019_annual.csv; tables/02_annual_counts_and_composition.csv; data/monthly_panel_independent.csv

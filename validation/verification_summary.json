@@ -1,0 +1,169 @@
+{
+  "core_checks": [
+    {
+      "metric": "arrivals",
+      "compared": 108,
+      "differences": 0
+    },
+    {
+      "metric": "same_day",
+      "compared": 108,
+      "differences": 0
+    },
+    {
+      "metric": "overnight",
+      "compared": 108,
+      "differences": 0
+    },
+    {
+      "metric": "guests",
+      "compared": 108,
+      "differences": 0
+    },
+    {
+      "metric": "occupancy_pct",
+      "compared": 108,
+      "differences": 0
+    }
+  ],
+  "mice_error_counts": {
+    "events": 10,
+    "participants": 25
+  },
+  "gap_total": 15.831242338554107,
+  "gap_overnight": 16.68431129543292,
+  "closer_overnight": 18,
+  "closer_total": 18,
+  "index_associations": [
+    {
+      "comparison": "arrivals_idx",
+      "spearman_demeaned": 0.5667953667953668,
+      "raw_index_ols_r_squared": 0.46709977848288853
+    },
+    {
+      "comparison": "overnight_idx",
+      "spearman_demeaned": 0.7984555984555985,
+      "raw_index_ols_r_squared": 0.6332873260185624
+    }
+  ],
+  "source_internal_checks": [
+    {
+      "series": "arrivals",
+      "rows": 108,
+      "total_mismatches": 0,
+      "negative_remainders": 0,
+      "partition_max_gap": 0.0
+    },
+    {
+      "series": "overnight",
+      "rows": 108,
+      "total_mismatches": 0,
+      "negative_remainders": 0,
+      "partition_max_gap": 0.0
+    },
+    {
+      "series": "same_day",
+      "rows": 108,
+      "total_mismatches": 0,
+      "negative_remainders": 0,
+      "partition_max_gap": 0.0
+    }
+  ],
+  "mice_annual_verified": [
+    {
+      "year": 2017,
+      "events": 1381.0,
+      "participants": 1901674.0
+    },
+    {
+      "year": 2018,
+      "events": 1427.0,
+      "participants": 2118000.0
+    },
+    {
+      "year": 2019,
+      "events": 1536.0,
+      "participants": 2012439.0
+    },
+    {
+      "year": 2020,
+      "events": 381.0,
+      "participants": 914464.0
+    },
+    {
+      "year": 2021,
+      "events": 449.0,
+      "participants": 1401292.0
+    },
+    {
+      "year": 2022,
+      "events": 472.0,
+      "participants": 1420847.0
+    },
+    {
+      "year": 2023,
+      "events": 1160.0,
+      "participants": 1607276.0
+    },
+    {
+      "year": 2024,
+      "events": 1524.0,
+      "participants": 1330088.0
+    },
+    {
+      "year": 2025,
+      "events": 1861.0,
+      "participants": 1472983.0
+    }
+  ],
+  "quarterly_associations": [
+    {
+      "data": "team",
+      "x": "events",
+      "y": "overnight",
+      "spearman": 0.1188811188811189
+    },
+    {
+      "data": "team",
+      "x": "events",
+      "y": "guests",
+      "spearman": 0.1328671328671329
+    },
+    {
+      "data": "team",
+      "x": "events",
+      "y": "arrivals",
+      "spearman": 0.6713286713286714
+    },
+    {
+      "data": "team",
+      "x": "participants",
+      "y": "overnight",
+      "spearman": 0.5314685314685316
+    },
+    {
+      "data": "verified",
+      "x": "events",
+      "y": "overnight",
+      "spearman": 0.1188811188811189
+    },
+    {
+      "data": "verified",
+      "x": "events",
+      "y": "guests",
+      "spearman": 0.1328671328671329
+    },
+    {
+      "data": "verified",
+      "x": "events",
+      "y": "arrivals",
+      "spearman": 0.6713286713286714
+    },
+    {
+      "data": "verified",
+      "x": "participants",
+      "y": "overnight",
+      "spearman": 0.5384615384615385
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+[
+  {
+    "path": "dashboard/app.py",
+    "bytes": 8896,
+    "sha256": "6419f187bf8e538b435f545e7a2a62d51e3491bf0022f51e6a3b01996bf6f68a"
+  },
+  {
+    "path": "dashboard/assets/dashboard.css",
+    "bytes": 1158,
+    "sha256": "4da29ab03a42da9a7543be8362e6bb7256a66ba38fed2f8ac9e388879f260b10"
+  },
+  {
+    "path": "dashboard/README.md",
+    "bytes": 859,
+    "sha256": "487f00e298d9d8a283e0e0c3f5964dbad592bc6c1c490b513279d7ca81125fb6"
+  },
+  {
+    "path": "dashboard/requirements.txt",
+    "bytes": 37,
+    "sha256": "c3a0501b060db95f6e436507bc7d7e718ce9aaa92bf7fd509366101ffce29af0"
+  },
+  {
+    "path": "data/all_source_versions.csv",
+    "bytes": 67080,
+    "sha256": "1b6eeac5832103a081d03003477874599aa5f63cd348676f3264e5d5d8a8cdbb"
+  },
+  {
+    "path": "data/annual_source_checks.csv",
+    "bytes": 5371,
+    "sha256": "a355dd5e8165811433c3343614c5fa7389fc14e6528cda841afae915bf2dad03"
+  },
+  {
+    "path": "data/Codebook.md",
+    "bytes": 798,
+    "sha256": "a2311f47d990977f5df6fe85b0eef2556c8cffea36af470ddd31d58e5842f3ce"
+  },
+  {
+    "path": "data/hotel_annual_with_2017.csv",
+    "bytes": 568,
+    "sha256": "c5a7148b1baf6892d782c45c11a9c71ee407d01f238eb4a9cd7b10fac3f9e71e"
+  },
+  {
+    "path": "data/macao_quarterly_verified.csv",
+    "bytes": 3688,
+    "sha256": "a273624d961e25376ad4f80a68a626a5776d7c3df72a0777332fec6da83bc2fe"
+  },
+  {
+    "path": "data/mice_quarterly_verified.csv",
+    "bytes": 2233,
+    "sha256": "ab38da3ef81ba20313ee24f500413e3eaa94b61a9610ad184f797cf83db07f1f"
+  },
+  {
+    "path": "data/monthly_panel_independent.csv",
+    "bytes": 6092,
+    "sha256": "eee999c7dd8d7106ce0d9cd06d7a9db37e0766c7329b1edc460e05cf3a2132df"
+  },
+  {
+    "path": "data/official_annual_occupancy_reference.csv",
+    "bytes": 400,
+    "sha256": "ad66dcc90d091436c8027903fc6ebb390b4695f8caec85ab0057348107f3e4a4"
+  },
+  {
+    "path": "data/selected_provenance.csv",
+    "bytes": 35634,
+    "sha256": "366b296fe99208eaedb99e5a420c721fb45c96ae0777e9e613aa6676eaa61a7a"
+  },
+  {
+    "path": "data/source_manifest.json",
+    "bytes": 7358,
+    "sha256": "2577f383faf565bf01b4451c6de8fc8a890e5b1bd953cc3764907f0cec5ad5b8"
+  },
+  {
+    "path": "data/source_markets_internal_check_only.csv",
+    "bytes": 19606,
+    "sha256": "c27fad5ad99bdd6bc5da5fa7a64495743247bcf31ca4316185d7c9d2fa73b9ef"
+  },
+  {
+    "path": "data/table_notes.json",
+    "bytes": 5068,
+    "sha256": "7fb4b65308181c135a3fc6791dfdfc4705b181259b3e506530ccb2656cf785b6"
+  },
+  {
+    "path": "documents/cisc7204-Class_D-Team_05-FinalReport.pdf",
+    "bytes": 1817704,
+    "sha256": "09a75c8fcfbcb2220c97610553055edd0783b7a43ca02b8e13c830b9f294ae51"
+  },
+  {
+    "path": "figures/01_full_monthly_trends.png",
+    "bytes": 280548,
+    "sha256": "9864e30dd44c1ba4a3b6d50e44e56658c1550a3d04085785c34022e874ad169c"
+  },
+  {
+    "path": "figures/02_same_month_means_and_ranges.png",
+    "bytes": 528133,
+    "sha256": "1092918c7276b3100fbacce30b2dfcd53ae932854a2be29078f6e9be1c43eb60"
+  },
+  {
+    "path": "figures/03_same_month_changes.png",
+    "bytes": 141519,
+    "sha256": "1a3e89066f180ca9eb84e7fc34c606e34f32d5a53651604f599124ef46bf2ddf"
+  },
+  {
+    "path": "figures/04_monthly_share_profiles.png",
+    "bytes": 302789,
+    "sha256": "80dda143b58100ebf2ca8c79c92063d0e36ad1134b83a09a74de7759147e9bb3"
+  },
+  {
+    "path": "figures/05_yearly_recovery_and_composition.png",
+    "bytes": 130314,
+    "sha256": "a718bd87ad8c41d2949cddba95312c7140328076697262438b3ba0b45cad2260"
+  },
+  {
+    "path": "figures/06_occupancy_heatmap_and_yearly_gaps.png",
+    "bytes": 144652,
+    "sha256": "582fbb8c8a0d12d0797dc695e1939a5246319142480098cb150225a95ffc51e4"
+  },
+  {
+    "path": "figures/07_supplementary_associations.png",
+    "bytes": 172711,
+    "sha256": "d860256b20ef94d9d19bf27750f666ddc20eb34c328ccc04d0281ceccba1f51d"
+  },
+  {
+    "path": "figures/08_disruption_years.png",
+    "bytes": 176418,
+    "sha256": "58a8ff0b26c84bbc62ce7c9bbc8db3a252a51c17cc3ce2eb93cb0baceae53452"
+  },
+  {
+    "path": "figures/09_endpoint_annual_2025_vs_2019.png",
+    "bytes": 77142,
+    "sha256": "6586aa328309e0fd8135da05196c96551648a9ce25b982dcc22e110390288246"
+  },
+  {
+    "path": "figures/10_endpoint_monthly_2025_vs_2019.png",
+    "bytes": 380691,
+    "sha256": "3a0e19f1044aac1c24e074c278b3faf651451cd3be7fdd68a80a6201e12a1951"
+  },
+  {
+    "path": "figures/11_yearly_recovery_two_benchmarks.png",
+    "bytes": 145797,
+    "sha256": "8a2a8929df6d8ce26bf6058cf5b5f4abf2f618ef3237c98947d542b1e46bd602"
+  },
+  {
+    "path": "figures/12_arrivals_occupancy_three_periods.png",
+    "bytes": 100698,
+    "sha256": "ce40921848281b2c06ba33b81bfaaf47eace17353103b94f3e6ede97598be3d3"
+  },
+  {
+    "path": "figures/13_annual_accommodation_context.png",
+    "bytes": 109830,
+    "sha256": "a1c1155f8247d37e61f07435ca26e735507926a50783fe6e7eab98795e026afd"
+  },
+  {
+    "path": "figures/14_corrected_mice_quarterly.png",
+    "bytes": 171759,
+    "sha256": "d38cdd61e68cf76d232b7881dcdc65878f72899aba463600ebb86d17c096b3d9"
+  },
+  {
+    "path": "figures/15_arrivals_change_waterfall.png",
+    "bytes": 50837,
+    "sha256": "df2e0dd20fd89d3b1f49ec7404d2517ed3cdc54ced728e40721ad1207500a327"
+  },
+  {
+    "path": "figures/15_arrivals_change_waterfall.svg",
+    "bytes": 1816,
+    "sha256": "d640af37abc39675405d55c7f6241220609d226589969f1abb8be05cad5b9038"
+  },
+  {
+    "path": "figures/16_arrivals_occupancy_stl.png",
+    "bytes": 398618,
+    "sha256": "1798a0e808ca3f77d0e017cb33e9f2950e2cceefee9de2588328f918ad4656bb"
+  },
+  {
+    "path": "figures/presentation/slide-06.png",
+    "bytes": 105753,
+    "sha256": "f3047ae34befe130ea49a5163c8e08b5cc134cc4b719eb8470467a6a6eb93686"
+  },
+  {
+    "path": "figures/presentation/slide-07.png",
+    "bytes": 41358,
+    "sha256": "18a85922ade6763838489e4303436d4b469dd41d321849a82a5f1e5a315b7540"
+  },
+  {
+    "path": "figures/presentation/slide-08.png",
+    "bytes": 46099,
+    "sha256": "e8b78e4379ea0e4beb4aa66d0f97a2e0fee4e4fdfdf9ddf1bd13c19d3818b20f"
+  },
+  {
+    "path": "figures/presentation/slide-10.png",
+    "bytes": 127075,
+    "sha256": "dbd727778b0504deee78ad723fc81848e4af1523077ade523f3e1e3b7b664871"
+  },
+  {
+    "path": "Macao_Tourism_Recovery_Aligned.ipynb",
+    "bytes": 5682594,
+    "sha256": "7013834aadd9a5647f7776c1681816506f032e083cdfd502837420a45f4472ae"
+  },
+  {
+    "path": "raw/core/2017_hotels.xls",
+    "bytes": 1062912,
+    "sha256": "5e926e76c690ea340b1c8f9a4dfa3c73bc39698e0485ed73dfd99e5b1440c9b9"
+  },
+  {
+    "path": "raw/core/2017_visitors.xls",
+    "bytes": 470016,
+    "sha256": "2e6aff629b53ee7eb7502344bdc7ac7d5315666e8a4729726fb4fce2b8705b2d"
+  },
+  {
+    "path": "raw/core/2018_hotels.xls",
+    "bytes": 1108480,
+    "sha256": "c5becb5e16a3d7e9e02f174d7c6b0f74359010b397638ff15334deb4d680f378"
+  },
+  {
+    "path": "raw/core/2018_visitors.xls",
+    "bytes": 399872,
+    "sha256": "dd253a3689d55ca6119ac71a739c3a75c9e918ebe6f504b77af2ac0a991316e1"
+  },
+  {
+    "path": "raw/core/2019_hotels.xls",
+    "bytes": 286208,
+    "sha256": "78b5fa155eff02298031cc1037394451ab6cff1b5621b98ab3c93114ad995158"
+  },
+  {
+    "path": "raw/core/2019_visitors.xls",
+    "bytes": 231936,
+    "sha256": "a469a38d77a6520be5b2f4a83019ad1f681a870aef2de5cae13fca9ee9227b89"
+  },
+  {
+    "path": "raw/core/2020_hotels.xls",
+    "bytes": 308224,
+    "sha256": "31c1a2ee89528d1e12ad813c3f7b9a73a2e803b667f93e5852526e16c26df1f6"
+  },
+  {
+    "path": "raw/core/2020_visitors.xls",
+    "bytes": 237568,
+    "sha256": "d40d585f07975ee6476fe6b816a6959cb29beb77f8cffc0cc7403e5e582326cb"
+  },
+  {
+    "path": "raw/core/2021_hotels.xls",
+    "bytes": 360448,
+    "sha256": "5f18ed311204ef1c721b8b4f4cba6013bbac8b098de71ba0c7a96b2ca72e7949"
+  },
+  {
+    "path": "raw/core/2021_visitors.xls",
+    "bytes": 276992,
+    "sha256": "faf52e209a51d652ceb5cf72e613d80a8828a001ffd7a5989f03714e0175a404"
+  },
+  {
+    "path": "raw/core/2022_hotels.xlsx",
+    "bytes": 150536,
+    "sha256": "00ed04e30226ed884b4761bfce8383f00683dc20ba0a287b29b7c09af878f072"
+  },
+  {
+    "path": "raw/core/2022_visitors.xlsx",
+    "bytes": 108266,
+    "sha256": "99befbe4dfd2b8a3225adf9f2e26684aa93abff1226e05db1156acff09451f6b"
+  },
+  {
+    "path": "raw/core/2023_hotels.xlsx",
+    "bytes": 148829,
+    "sha256": "57d82bc1293b180a314834052b715b9eff80f547fd0926fd3d80f9968b1bba8c"
+  },
+  {
+    "path": "raw/core/2023_visitors.xlsx",
+    "bytes": 111178,
+    "sha256": "b1a415115fac1411f74d946139d29266353976b08b7e45d08538971c829ca61f"
+  },
+  {
+    "path": "raw/core/2024_hotels.xlsx",
+    "bytes": 153963,
+    "sha256": "399bff2b0300bb5472b34b30d7b9bc3981c8d646fd22dc7d4dd2b90bd4aaf7c7"
+  },
+  {
+    "path": "raw/core/2024_visitors.xlsx",
+    "bytes": 112547,
+    "sha256": "8d3216205929943caf816b59a997fbf0fbe174ed9afc3488ee73608f359da3ab"
+  },
+  {
+    "path": "raw/core/2025_hotels.xlsx",
+    "bytes": 155380,
+    "sha256": "87d6fb260d21203e9f118655b65999ca7bb915a7e6cc2dbdd9bca5d7ca457df8"
+  },
+  {
+    "path": "raw/core/2025_visitors.xlsx",
+    "bytes": 102628,
+    "sha256": "3d30f1f733598ccbd8c018ef853acb1423c43554351c7a4fe29ed469a693f367"
+  },
+  {
+    "path": "raw/mice/MICE_2017_Q1.xls",
+    "bytes": 108032,
+    "sha256": "2d2bc3ef620743c7059c1034010edfeae56d47e0d9b600ccc666cf5ca3eb859d"
+  },
+  {
+    "path": "raw/mice/MICE_2017_Q2.xls",
+    "bytes": 177152,
+    "sha256": "c5f5642bc66ce4b70ba5096837b62f90b25a009116524723de29b562cc88f9e6"
+  },
+  {
+    "path": "raw/mice/MICE_2017_Q3.xls",
+    "bytes": 196608,
+    "sha256": "60c963408f45c66b2d2d32e6bd6e355f87a77fc6ebb8340f9b9fb77ec2dd26e0"
+  },
+  {
+    "path": "raw/mice/MICE_2017_Q4.xls",
+    "bytes": 145408,
+    "sha256": "2dbe38b725cf6d2d86c6cd5660d83179818e5dd593ab0be0757d5614df55abae"
+  },
+  {
+    "path": "raw/mice/MICE_2018_Q1.xls",
+    "bytes": 212992,
+    "sha256": "ceef3e38653a6aac0df30293aff9f91abf0b769a2de4fa4c9d51fd4b24757594"
+  },
+  {
+    "path": "raw/mice/MICE_2018_Q2.xls",
+    "bytes": 170496,
+    "sha256": "0848414d9b8f4c2538ba9502847a53cc2a7dc222e0e42cd35c8ee4187d290f9b"
+  },
+  {
+    "path": "raw/mice/MICE_2018_Q3.xls",
+    "bytes": 166912,
+    "sha256": "d6370399c06e72a82eb6e0233e46c8547c40d7824374a78721e70dd19de0cf4a"
+  },
+  {
+    "path": "raw/mice/MICE_2018_Q4.xls",
+    "bytes": 172032,
+    "sha256": "f536ba6001ae61bf14ac07798e80619e31c4119be63353d236dfcd8c4e15c542"
+  },
+  {
+    "path": "raw/mice/MICE_2019_Q1.xls",
+    "bytes": 107008,
+    "sha256": "5d949b4cd0e1bd6a9070b8735503d15c5dd8cfc259a81eff106e3cc067461253"
+  },
+  {
+    "path": "raw/mice/MICE_2019_Q2.xls",
+    "bytes": 172032,
+    "sha256": "13f073ea2b108b18a97705599bfbb94610635d4c3eeca7edb7824a1983b3a21d"
+  },
+  {
+    "path": "raw/mice/MICE_2019_Q3.xls",
+    "bytes": 174592,
+    "sha256": "4586d2ba14e069aa443cf13f7362372d6aa51523cd26c9710f3bd7f44fae8669"
+  },
+  {
+    "path": "raw/mice/MICE_2019_Q4.xls",
+    "bytes": 173056,
+    "sha256": "cd36ed8c362a9dea973aff885c0c076420405ba51ce4aaca748ae9f0c1578fba"
+  },
+  {
+    "path": "raw/mice/MICE_2020_Q1.xls",
+    "bytes": 110080,
+    "sha256": "46ca73f2b3e62a08afa1e8182aa82d3acb84a806e6f8b2915e04d7e27f883ad0"
+  },
+  {
+    "path": "raw/mice/MICE_2020_Q2.xls",
+    "bytes": 169984,
+    "sha256": "5226191ba3301840818eac8294f7fd147e331c82cd50eb83850e59761f05f196"
+  },
+  {
+    "path": "raw/mice/MICE_2020_Q3.xls",
+    "bytes": 171520,
+    "sha256": "6a02fa800ebda762046b63b673ee1b08b7926fd9cf139596ad6f6d4e7faa3ab4"
+  },
+  {
+    "path": "raw/mice/MICE_2020_Q4.xls",
+    "bytes": 167424,
+    "sha256": "a40be5004efbaa80281ac3c2a0251f87c6d905859c9f9dd3c62299f6d4010251"
+  },
+  {
+    "path": "raw/mice/MICE_2021_Q1.xls",
+    "bytes": 132608,
+    "sha256": "44ee9fcd7f2b07245488f0e205054c64c6069dc65000ca086711b3bc70e4c1f7"
+  },
+  {
+    "path": "raw/mice/MICE_2021_Q2.xls",
+    "bytes": 179712,
+    "sha256": "3391c124cc634b707705ecd85859c2287bee8e2c3aa644e79d5892f6913326d7"
+  },
+  {
+    "path": "raw/mice/MICE_2021_Q3.xls",
+    "bytes": 219136,
+    "sha256": "fd3d8b9cc41b62ce5145893628d33cb80d29ddfdee0f9deb3a7d6d953346b1e3"
+  },
+  {
+    "path": "raw/mice/MICE_2021_Q4.xls",
+    "bytes": 215040,
+    "sha256": "d561f5e499254b8082a325551ac67e0cf0ecb33de65d057f1c708a78083db235"
+  },
+  {
+    "path": "raw/mice/MICE_2022_Q1.xls",
+    "bytes": 171008,
+    "sha256": "008015c3dc730c5ebcf6e18b547c3cb3aceeb0e2b30dc73998fc5472cfb191ad"
+  },
+  {
+    "path": "raw/mice/MICE_2022_Q2.xls",
+    "bytes": 262144,
+    "sha256": "38bae46ce70ffcc85dbb5262c069d7d51b7c9dd9f194c6ff9284c26b1303dfaf"
+  },
+  {
+    "path": "raw/mice/MICE_2022_Q3.xls",
+    "bytes": 262144,
+    "sha256": "2edff489fd04ca047afac913c4492af43b89645b5bff31fd70e53c838413c781"
+  },
+  {
+    "path": "raw/mice/MICE_2022_Q4.xlsx",
+    "bytes": 93824,
+    "sha256": "9dd03425ab5c3c128932db5097555a601e4af41be47f6144c5f5850a97ec595f"
+  },
+  {
+    "path": "raw/mice/MICE_2023_Q4.xlsx",
+    "bytes": 90639,
+    "sha256": "f35d56b1d41d350eabf186af9b899e25c28c619b62e16384e119e5d70ea91025"
+  },
+  {
+    "path": "raw/mice/MICE_2024_Q4.xlsx",
+    "bytes": 96566,
+    "sha256": "87e66f15395d9f76a7e43f4c5503d00b7a68343a607248f177a1711166ea8912"
+  },
+  {
+    "path": "raw/mice/MICE_2025_Q4.xlsx",
+    "bytes": 85270,
+    "sha256": "14c090edf609e31ee253ef3f9500c88ff7803238b051e162b5156fae955b1383"
+  },
+  {
+    "path": "README.md",
+    "bytes": 5559,
+    "sha256": "69b684fa4db63b7c131aaa02416878335c8855d83fa66e555ab39cc4556b60eb"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 126,
+    "sha256": "c24b974d331b59b8260760403f452d06c03491de1f47160bd72c129117992e2e"
+  },
+  {
+    "path": "results_summary.json",
+    "bytes": 11807,
+    "sha256": "d706d382b8ebc547bad0b4606150ee3391a29ab8697d6aa4b8219b4c0185755a"
+  },
+  {
+    "path": "rq1-composition/reproduce_rq1_composition.py",
+    "bytes": 11687,
+    "sha256": "8cb08aeadd50e7d29add6eaadd0f09b39f4d88de97f7eab2319e59e722d5ca26"
+  },
+  {
+    "path": "rq1-composition/rq1_2019_vs_2025_composition.csv",
+    "bytes": 341,
+    "sha256": "a5bb01347fd75e53cb37397cb9f76c3e1cfa6108cb6f65288861311acbe8b82f"
+  },
+  {
+    "path": "rq1-composition/rq1_handoff.txt",
+    "bytes": 2576,
+    "sha256": "96b3bc4cd8a629f78046a05ef248caed9d6eccdfc295e1b8a31e20cda4de5602"
+  },
+  {
+    "path": "rq1-composition/rq1_results_and_caption.md",
+    "bytes": 1861,
+    "sha256": "a2f1fb31050953085beb0a811805291bd8bdc3dbe45147ed77bf11453cbf4e2b"
+  },
+  {
+    "path": "rq1-composition/rq1_visitor_composition_waterfall.png",
+    "bytes": 164661,
+    "sha256": "74621f27c0d8f11501946e638facb7276dfe5f641b42f9e427b4cabb10916606"
+  },
+  {
+    "path": "rq1-composition/rq1_visitor_composition_waterfall.svg",
+    "bytes": 9282,
+    "sha256": "92be804195821d11f45d747e2b4614268098bd61280ab2edccb49c6f3648fbaa"
+  },
+  {
+    "path": "run_analysis.py",
+    "bytes": 23060,
+    "sha256": "0f735254be4623b0697ac7f7f16bd11b9f6a2f19f22d4add9b058206cbc06a88"
+  },
+  {
+    "path": "scripts/analyze_occupancy.py",
+    "bytes": 1524,
+    "sha256": "3ee0699858fa5bfaf20b25cc4dba83e8de0661a5e59cb40d70c09ed080765228"
+  },
+  {
+    "path": "scripts/check_rq3_sensitivity.py",
+    "bytes": 1267,
+    "sha256": "ce718798fb986d8d5bce98b2b998933ea1cc0d663783dfbbd13a18cb4566f414"
+  },
+  {
+    "path": "scripts/prepare_core_data.py",
+    "bytes": 4070,
+    "sha256": "a9039fd53eb4beb2eda56f1c7a5de674521250b230fa6a2474a410dbad637f74"
+  },
+  {
+    "path": "START_HERE_Results_and_Figures.html",
+    "bytes": 3821896,
+    "sha256": "ffc9e8d3eae8f3e08add5dea7d4536da99efcbfb8272bbbf9b2e8245ef1e728c"
+  },
+  {
+    "path": "tables/01_same_month_comparison.csv",
+    "bytes": 7152,
+    "sha256": "8b0f534d442d09173625983f005568c379443b41bb0c3b9aaf5d8826ad5f454f"
+  },
+  {
+    "path": "tables/02_annual_counts_and_composition.csv",
+    "bytes": 856,
+    "sha256": "ddb0d2978bdf4f4a845be78e8b987d1bd8949e6dd6069d06a805c3604a5ebda6"
+  },
+  {
+    "path": "tables/03_period_scale_summary.csv",
+    "bytes": 590,
+    "sha256": "5fe4fa714bc263c0301c20b9c943f3990be3e84112bb276e1bbc6eb68defb3b5"
+  },
+  {
+    "path": "tables/04_period_composition.csv",
+    "bytes": 244,
+    "sha256": "33627d55f67ff6ae85a348d117dc8028bfd9f491cada4ac5f5939ff15651dd60"
+  },
+  {
+    "path": "tables/05_equal_year_monthly_share_profiles.csv",
+    "bytes": 2109,
+    "sha256": "05687f0c1437c148591cca75b2c0eafa274d3a5001605440fa0b2813ff33dee8"
+  },
+  {
+    "path": "tables/06_monthly_profile_summary.csv",
+    "bytes": 659,
+    "sha256": "8f20f3149a1611dc4cc99c10c5c42ff744a1cf44ce5db5d4afbc0d71602dad79"
+  },
+  {
+    "path": "tables/07_monthly_analysis_panel.csv",
+    "bytes": 26566,
+    "sha256": "3eb73201768c87e51ade69f3e2cdfb79d2180739fd0ec19a21bd486689400282"
+  },
+  {
+    "path": "tables/08_baseline_and_day_count_sensitivity.csv",
+    "bytes": 4409,
+    "sha256": "8ced68319cce0459bf1b70de0e5147fdda7a896cf7ead645b958baf648eb2b34"
+  },
+  {
+    "path": "tables/09_january_february_check.csv",
+    "bytes": 312,
+    "sha256": "e5c05ad14545c52eceb4a1fa759c007ee91767ed39a043bcffdcbd32ba794424"
+  },
+  {
+    "path": "tables/10_exploratory_associations.csv",
+    "bytes": 487,
+    "sha256": "510d3bc9d52d0759bae7691339a3cfb1ac6bdca661d46a90f572306fd9cdb854"
+  },
+  {
+    "path": "tables/11_official_annual_occupancy_reference.csv",
+    "bytes": 400,
+    "sha256": "ad66dcc90d091436c8027903fc6ebb390b4695f8caec85ab0057348107f3e4a4"
+  },
+  {
+    "path": "tables/12_endpoint_2025_vs_2019_annual.csv",
+    "bytes": 527,
+    "sha256": "5f74887b89111fad6ad10b494e7a8752ea2622a83dabfd58bcc4fec10b63fc4a"
+  },
+  {
+    "path": "tables/13_endpoint_2025_vs_2019_monthly.csv",
+    "bytes": 3475,
+    "sha256": "da428eb4442562c673d3dc3f35a4a9aeb7504c03d57524165802c8a8c82d425e"
+  },
+  {
+    "path": "tables/14_annual_recovery_both_benchmarks.csv",
+    "bytes": 662,
+    "sha256": "28511bce4e37a0f7fecd0c299ddd45ea1ab4bb79cc2467adfee1fc65ffe972ae"
+  },
+  {
+    "path": "tables/15_arrivals_occupancy_three_periods.csv",
+    "bytes": 342,
+    "sha256": "d959e13a69fcd369fcef969ca4697eff3eb5cb280c2ca8b0348b63f8003638d7"
+  },
+  {
+    "path": "tables/16_corrected_mice_supplementary_associations.csv",
+    "bytes": 182,
+    "sha256": "ff463b19904197dea65be23a34fd5c2909bf01d24ce332e67cf4170f9dfe03f8"
+  },
+  {
+    "path": "tables/17_annual_accommodation_context.csv",
+    "bytes": 571,
+    "sha256": "9430acaf24518056260e4b682924035291e388a9e0586598852b4d347e76e73d"
+  },
+  {
+    "path": "tables/18_occupancy_regression.csv",
+    "bytes": 1319,
+    "sha256": "2bbe35adf0f04955ca5acf969767cf7adb20621b5a5d3548aae7d0306b6b4da3"
+  },
+  {
+    "path": "tables/19_rq3_sensitivity.csv",
+    "bytes": 581,
+    "sha256": "bb7816d074a44390d86dc0f6f6efa0bf7b6f111df4b46749a2898874e274a17a"
+  },
+  {
+    "path": "validation/quarterly_association_recheck.csv",
+    "bytes": 375,
+    "sha256": "ca3ca5a46190dc9f59b7fe736982655ccb21c2d620317f96611c9c1b7f0e74aa"
+  },
+  {
+    "path": "validation/quarterly_comparison.csv",
+    "bytes": 6096,
+    "sha256": "e64aa530f5295625783f143de075592b41140ba5e49623e4813dbd78899f1019"
+  },
+  {
+    "path": "validation/Verification_Report.md",
+    "bytes": 3809,
+    "sha256": "1b8303fe7ba38c9635e54983950182cda000fa48093e706e4a43fc402470fb89"
+  },
+  {
+    "path": "validation/verification_summary.json",
+    "bytes": 3462,
+    "sha256": "cd7fd2c4c7c04ccf20b3a334799f39d2800283285d154ece3af580c23fdeb377"
+  }
+]
