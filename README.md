@@ -4,6 +4,18 @@ How far did Macao's visitor arrivals and hotel occupancy recover, how did monthl
 
 [Open the analysis notebook with saved outputs](Macao_Tourism_Recovery_Aligned.ipynb).
 
+## Project materials
+
+- [Final research report](documents/cisc7204-Class_D-Team_05-FinalReport.pdf)
+- [Final presentation](cisc7204-Class_D-Team_05-FinalPPT.pptx)
+- [Offline results snapshot](START_HERE_Results_and_Figures.html)
+- [Interactive dashboard instructions](dashboard/README.md)
+- [Original visitor and hotel workbooks](raw/core/) and [MICE workbooks](raw/mice/)
+- [Data verification report](validation/Verification_Report.md)
+- [File-by-file archive upload check](archive_upload_audit.txt)
+
+The supplementary source-market file carries an internal-check label because its individual components have yet to receive a complete independent source-cell audit. It contains aggregate monthly counts by source region and is excluded from the formal figures. The included `file_manifest.json` records the original archive's file hashes. This repository has subsequently revised documentation, dependency lists and regenerated outputs.
+
 ## Findings
 
 ### RQ1 — Recovery levels and visitor composition
@@ -80,6 +92,17 @@ jupyter lab Macao_Tourism_Recovery_Aligned.ipynb
 ```
 
 Select **Restart Kernel and Run All Cells** to execute the analysis in order. The notebook also contains the visitor-composition waterfall, exploratory STL decomposition and presentation figure exports. It uses the included prepared CSVs and the two regression scripts. The uploaded notebook retains the original archive's saved outputs.
+
+### Rebuild the prepared monthly data
+
+The original DSEC visitor and hotel workbooks are included under `raw/core/`. With the dependencies installed, run the following from the repository directory.
+
+```sh
+python scripts/prepare_core_data.py
+python run_analysis.py
+```
+
+The extraction script rebuilds the core monthly panel. Prepared annual accommodation and corrected MICE inputs retain their separate provenance and validation records. To verify the visitor-composition table after running the notebook, use `python rq1-composition/reproduce_rq1_composition.py`.
 
 ## Credits
 

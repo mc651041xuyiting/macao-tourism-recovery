@@ -1,0 +1,376 @@
+原始项目文件逐项上传核对
+
+仓库 https://github.com/mc651041xuyiting/macao-tourism-recovery
+核对来源为本次聊天此前完整解压并保留的原始档案。
+原始文件共 123 个，此前存在 47 个，本次补传 76 个，最终遗漏 0 个。
+内部项目目录映射到仓库根目录，外层 FinalPPT.pptx 也位于仓库根目录。
+README、requirements 和部分重新生成结果使用已发布修订版本。file_manifest.json 记录的是原始档案的哈希。
+
+[已上传] Macao_Tourism_Recovery_Aligned.ipynb
+  此前已上传，原文件字节一致
+
+[已上传] README.md
+  此前已上传，仓库使用修订或重新生成版本
+
+[已上传] START_HERE_Results_and_Figures.html
+  本次补传，原文件字节一致
+
+[已上传] cisc7204-Class_D-Team_05-FinalPPT.pptx
+  本次补传，原文件字节一致
+
+[已上传] dashboard/README.md
+  本次补传，原文件字节一致
+
+[已上传] dashboard/app.py
+  本次补传，原文件字节一致
+
+[已上传] dashboard/assets/dashboard.css
+  本次补传，原文件字节一致
+
+[已上传] dashboard/requirements.txt
+  本次补传，原文件字节一致
+
+[已上传] data/Codebook.md
+  此前已上传，仅换行格式不同
+
+[已上传] data/all_source_versions.csv
+  本次补传，原文件字节一致
+
+[已上传] data/annual_source_checks.csv
+  本次补传，原文件字节一致
+
+[已上传] data/hotel_annual_with_2017.csv
+  此前已上传，仅换行格式不同
+
+[已上传] data/macao_quarterly_verified.csv
+  此前已上传，仅换行格式不同
+
+[已上传] data/mice_quarterly_verified.csv
+  本次补传，原文件字节一致
+
+[已上传] data/monthly_panel_independent.csv
+  此前已上传，仅换行格式不同
+
+[已上传] data/official_annual_occupancy_reference.csv
+  此前已上传，仅换行格式不同
+
+[已上传] data/selected_provenance.csv
+  此前已上传，仅换行格式不同
+
+[已上传] data/source_manifest.json
+  此前已上传，仅换行格式不同
+
+[已上传] data/source_markets_internal_check_only.csv
+  本次补传，原文件字节一致
+
+[已上传] data/table_notes.json
+  本次补传，原文件字节一致
+
+[已上传] documents/cisc7204-Class_D-Team_05-FinalReport.pdf
+  本次补传，原文件字节一致
+
+[已上传] figures/01_full_monthly_trends.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/02_same_month_means_and_ranges.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/03_same_month_changes.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/04_monthly_share_profiles.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/05_yearly_recovery_and_composition.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/06_occupancy_heatmap_and_yearly_gaps.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/07_supplementary_associations.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/08_disruption_years.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/09_endpoint_annual_2025_vs_2019.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/10_endpoint_monthly_2025_vs_2019.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/11_yearly_recovery_two_benchmarks.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/12_arrivals_occupancy_three_periods.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/13_annual_accommodation_context.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/14_corrected_mice_quarterly.png
+  此前已上传，原文件字节一致
+
+[已上传] figures/15_arrivals_change_waterfall.png
+  本次补传，原文件字节一致
+
+[已上传] figures/15_arrivals_change_waterfall.svg
+  本次补传，原文件字节一致
+
+[已上传] figures/16_arrivals_occupancy_stl.png
+  本次补传，原文件字节一致
+
+[已上传] figures/presentation/slide-06.png
+  本次补传，原文件字节一致
+
+[已上传] figures/presentation/slide-07.png
+  本次补传，原文件字节一致
+
+[已上传] figures/presentation/slide-08.png
+  本次补传，原文件字节一致
+
+[已上传] figures/presentation/slide-10.png
+  本次补传，原文件字节一致
+
+[已上传] file_manifest.json
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2017_hotels.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2017_visitors.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2018_hotels.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2018_visitors.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2019_hotels.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2019_visitors.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2020_hotels.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2020_visitors.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2021_hotels.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2021_visitors.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2022_hotels.xlsx
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2022_visitors.xlsx
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2023_hotels.xlsx
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2023_visitors.xlsx
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2024_hotels.xlsx
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2024_visitors.xlsx
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2025_hotels.xlsx
+  本次补传，原文件字节一致
+
+[已上传] raw/core/2025_visitors.xlsx
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2017_Q1.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2017_Q2.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2017_Q3.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2017_Q4.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2018_Q1.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2018_Q2.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2018_Q3.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2018_Q4.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2019_Q1.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2019_Q2.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2019_Q3.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2019_Q4.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2020_Q1.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2020_Q2.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2020_Q3.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2020_Q4.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2021_Q1.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2021_Q2.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2021_Q3.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2021_Q4.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2022_Q1.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2022_Q2.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2022_Q3.xls
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2022_Q4.xlsx
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2023_Q4.xlsx
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2024_Q4.xlsx
+  本次补传，原文件字节一致
+
+[已上传] raw/mice/MICE_2025_Q4.xlsx
+  本次补传，原文件字节一致
+
+[已上传] requirements.txt
+  此前已上传，仓库使用修订或重新生成版本
+
+[已上传] results_summary.json
+  此前已上传，仓库使用修订或重新生成版本
+
+[已上传] rq1-composition/reproduce_rq1_composition.py
+  本次补传，原文件字节一致
+
+[已上传] rq1-composition/rq1_2019_vs_2025_composition.csv
+  本次补传，原文件字节一致
+
+[已上传] rq1-composition/rq1_handoff.txt
+  本次补传，原文件字节一致
+
+[已上传] rq1-composition/rq1_results_and_caption.md
+  本次补传，原文件字节一致
+
+[已上传] rq1-composition/rq1_visitor_composition_waterfall.png
+  本次补传，原文件字节一致
+
+[已上传] rq1-composition/rq1_visitor_composition_waterfall.svg
+  本次补传，原文件字节一致
+
+[已上传] run_analysis.py
+  此前已上传，仅换行格式不同
+
+[已上传] scripts/analyze_occupancy.py
+  此前已上传，仅换行格式不同
+
+[已上传] scripts/check_rq3_sensitivity.py
+  此前已上传，仅换行格式不同
+
+[已上传] scripts/prepare_core_data.py
+  本次补传，原文件字节一致
+
+[已上传] tables/01_same_month_comparison.csv
+  此前已上传，仅换行格式不同
+
+[已上传] tables/02_annual_counts_and_composition.csv
+  此前已上传，仓库使用修订或重新生成版本
+
+[已上传] tables/03_period_scale_summary.csv
+  此前已上传，仅换行格式不同
+
+[已上传] tables/04_period_composition.csv
+  此前已上传，仅换行格式不同
+
+[已上传] tables/05_equal_year_monthly_share_profiles.csv
+  此前已上传，仅换行格式不同
+
+[已上传] tables/06_monthly_profile_summary.csv
+  此前已上传，仓库使用修订或重新生成版本
+
+[已上传] tables/07_monthly_analysis_panel.csv
+  此前已上传，仅换行格式不同
+
+[已上传] tables/08_baseline_and_day_count_sensitivity.csv
+  此前已上传，仅换行格式不同
+
+[已上传] tables/09_january_february_check.csv
+  此前已上传，仅换行格式不同
+
+[已上传] tables/10_exploratory_associations.csv
+  此前已上传，仓库使用修订或重新生成版本
+
+[已上传] tables/11_official_annual_occupancy_reference.csv
+  此前已上传，仅换行格式不同
+
+[已上传] tables/12_endpoint_2025_vs_2019_annual.csv
+  此前已上传，仅换行格式不同
+
+[已上传] tables/13_endpoint_2025_vs_2019_monthly.csv
+  此前已上传，仅换行格式不同
+
+[已上传] tables/14_annual_recovery_both_benchmarks.csv
+  此前已上传，仅换行格式不同
+
+[已上传] tables/15_arrivals_occupancy_three_periods.csv
+  此前已上传，仓库使用修订或重新生成版本
+
+[已上传] tables/16_corrected_mice_supplementary_associations.csv
+  此前已上传，仓库使用修订或重新生成版本
+
+[已上传] tables/17_annual_accommodation_context.csv
+  此前已上传，仅换行格式不同
+
+[已上传] tables/18_occupancy_regression.csv
+  此前已上传，仓库使用修订或重新生成版本
+
+[已上传] tables/19_rq3_sensitivity.csv
+  此前已上传，仓库使用修订或重新生成版本
+
+[已上传] validation/Verification_Report.md
+  本次补传，原文件字节一致
+
+[已上传] validation/quarterly_association_recheck.csv
+  本次补传，原文件字节一致
+
+[已上传] validation/quarterly_comparison.csv
+  本次补传，原文件字节一致
+
+[已上传] validation/verification_summary.json
+  本次补传，原文件字节一致
