@@ -1,0 +1,6 @@
+﻿metric,baseline_year,comparison_year,baseline_value,comparison_value,absolute_change,change_pct,unit
+arrivals,2019,2025,39406181.0,40069360.0,663179.0,1.6829314162668974,visitor trips
+same_day,2019,2025,20773482.0,23524943.0,2751461.0,13.24506406773789,visitor trips
+overnight,2019,2025,18632699.0,16544417.0,-2088282.0,-11.20761946511345,visitor trips
+guests,2019,2025,14102425.0,14559875.0,457450.0,3.2437683589878974,registrations
+occupancy_pct,2019,2025,90.8,89.4,-1.3999999999999915,,percentage points for change

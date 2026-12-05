@@ -1,0 +1,205 @@
+[
+  {
+    "file": "2025_visitors.xlsx",
+    "url": "https://www.dsec.gov.mo/getAttachment/ed943c71-da7a-4312-ae02-86f09acbf518/CPE_MV_FR_2025_Y.aspx",
+    "year": "2025",
+    "kind": "visitors",
+    "bytes": 102628,
+    "sha256": "3d30f1f733598ccbd8c018ef853acb1423c43554351c7a4fe29ed469a693f367",
+    "status": "downloaded"
+  },
+  {
+    "file": "2025_hotels.xlsx",
+    "url": "https://www.dsec.gov.mo/getAttachment/2b44616c-6bb4-4b11-aa5f-81e73887ef5e/CPE_EOH_FR_2025_Y.aspx",
+    "year": "2025",
+    "kind": "hotels",
+    "bytes": 155380,
+    "sha256": "87d6fb260d21203e9f118655b65999ca7bb915a7e6cc2dbdd9bca5d7ca457df8",
+    "status": "downloaded"
+  },
+  {
+    "file": "2024_visitors.xlsx",
+    "url": "https://www.dsec.gov.mo/getAttachment/91467be1-7f76-4a82-9b49-1fbc29773453/E_MV_FR_2024_Y.aspx",
+    "year": "2024",
+    "kind": "visitors",
+    "bytes": 112547,
+    "sha256": "8d3216205929943caf816b59a997fbf0fbe174ed9afc3488ee73608f359da3ab",
+    "status": "downloaded"
+  },
+  {
+    "file": "2024_hotels.xlsx",
+    "url": "https://www.dsec.gov.mo/getAttachment/95cd3974-dd27-4cc3-bdec-8e98d4f2190f/E_EOH_FR_2024_Y.aspx",
+    "year": "2024",
+    "kind": "hotels",
+    "bytes": 153963,
+    "sha256": "399bff2b0300bb5472b34b30d7b9bc3981c8d646fd22dc7d4dd2b90bd4aaf7c7",
+    "status": "downloaded"
+  },
+  {
+    "file": "2023_visitors.xlsx",
+    "url": "https://www.dsec.gov.mo/getAttachment/5928fee0-18ac-41ee-adce-8c7c3c458309/E_MV_FR_2023_Y.aspx",
+    "status": "downloaded",
+    "bytes": 111178,
+    "sha256": "b1a415115fac1411f74d946139d29266353976b08b7e45d08538971c829ca61f"
+  },
+  {
+    "file": "2023_hotels.xlsx",
+    "url": "https://www.dsec.gov.mo/getAttachment/de2c932b-8a91-497b-891b-3a1e07a8b9ee/E_EOH_FR_2023_Y.aspx",
+    "status": "downloaded",
+    "bytes": 148829,
+    "sha256": "57d82bc1293b180a314834052b715b9eff80f547fd0926fd3d80f9968b1bba8c"
+  },
+  {
+    "file": "2022_visitors.xlsx",
+    "url": "https://www.dsec.gov.mo/getAttachment/d08fa87a-a954-49e1-ae12-746cd44bd51d/E_MV_FR_2022_Y.aspx",
+    "year": "2022",
+    "kind": "visitors",
+    "bytes": 108266,
+    "sha256": "99befbe4dfd2b8a3225adf9f2e26684aa93abff1226e05db1156acff09451f6b",
+    "status": "downloaded"
+  },
+  {
+    "file": "2022_hotels.xlsx",
+    "url": "https://www.dsec.gov.mo/getAttachment/654a3436-a355-42c7-9aee-9ee79522631e/E_EOH_FR_2022_Y.aspx",
+    "year": "2022",
+    "kind": "hotels",
+    "bytes": 150536,
+    "sha256": "00ed04e30226ed884b4761bfce8383f00683dc20ba0a287b29b7c09af878f072",
+    "status": "downloaded"
+  },
+  {
+    "file": "2021_visitors.xls",
+    "url": "https://www.dsec.gov.mo/getAttachment/b177caaa-fcc4-43f2-b9d2-909af79afabb/E_MV_FR_2021_Y.aspx",
+    "year": "2021",
+    "kind": "visitors",
+    "bytes": 276992,
+    "sha256": "faf52e209a51d652ceb5cf72e613d80a8828a001ffd7a5989f03714e0175a404",
+    "status": "downloaded"
+  },
+  {
+    "file": "2021_hotels.xls",
+    "url": "https://www.dsec.gov.mo/getAttachment/31a13aca-0677-40c9-8938-42c3312cff5f/E_EOH_FR_2021_Y.aspx",
+    "year": "2021",
+    "kind": "hotels",
+    "bytes": 360448,
+    "sha256": "5f18ed311204ef1c721b8b4f4cba6013bbac8b098de71ba0c7a96b2ca72e7949",
+    "status": "downloaded"
+  },
+  {
+    "file": "2020_visitors.xls",
+    "url": "https://www.dsec.gov.mo/getAttachment/d1a66bf7-e371-473b-8b97-488f69ffa25e/E_MV_TAB_2020_Y.aspx",
+    "year": "2020",
+    "kind": "visitors",
+    "bytes": 237568,
+    "sha256": "d40d585f07975ee6476fe6b816a6959cb29beb77f8cffc0cc7403e5e582326cb",
+    "status": "downloaded"
+  },
+  {
+    "file": "2020_hotels.xls",
+    "url": "https://www.dsec.gov.mo/getAttachment/429bf5db-25de-447c-aa7a-02557008a1c3/E_EOH_TAB_2020_Y.aspx",
+    "year": "2020",
+    "kind": "hotels",
+    "bytes": 308224,
+    "sha256": "31c1a2ee89528d1e12ad813c3f7b9a73a2e803b667f93e5852526e16c26df1f6",
+    "status": "downloaded"
+  },
+  {
+    "file": "2019_visitors.xls",
+    "url": "https://www.dsec.gov.mo/getAttachment/9d80668e-a8af-4ee9-9b40-f155863911d6/CPE_MV_FR_2019_Y.aspx",
+    "year": "2019",
+    "kind": "visitors",
+    "bytes": 231936,
+    "sha256": "a469a38d77a6520be5b2f4a83019ad1f681a870aef2de5cae13fca9ee9227b89",
+    "status": "downloaded"
+  },
+  {
+    "file": "2019_hotels.xls",
+    "url": "https://www.dsec.gov.mo/getAttachment/7494996f-deed-4451-bfb0-706880fb025d/CPE_EOH_FR_2019_Y.aspx",
+    "year": "2019",
+    "kind": "hotels",
+    "bytes": 286208,
+    "sha256": "78b5fa155eff02298031cc1037394451ab6cff1b5621b98ab3c93114ad995158",
+    "status": "downloaded"
+  },
+  {
+    "file": "2018_visitors.xls",
+    "url": "https://www.dsec.gov.mo/getAttachment/700a70bd-79d7-4569-8491-67a550a300ef/E_TUR_PUB_2018_Y_1.aspx",
+    "year": "2018",
+    "kind": "visitors",
+    "bytes": 399872,
+    "sha256": "dd253a3689d55ca6119ac71a739c3a75c9e918ebe6f504b77af2ac0a991316e1",
+    "status": "downloaded"
+  },
+  {
+    "file": "2018_hotels.xls",
+    "url": "https://www.dsec.gov.mo/getAttachment/fd1b6609-804f-484f-a6b6-f87c199d1693/E_TUR_PUB_2018_Y_2.aspx",
+    "year": "2018",
+    "kind": "hotels",
+    "bytes": 1108480,
+    "sha256": "c5becb5e16a3d7e9e02f174d7c6b0f74359010b397638ff15334deb4d680f378",
+    "status": "downloaded"
+  },
+  {
+    "file": "2017_visitors.xls",
+    "url": "https://www.dsec.gov.mo/getAttachment/1b85a2d1-22f9-4838-9245-30be346c7d68/E_TUR_PUB_2017_Y_1.aspx",
+    "year": "2017",
+    "kind": "visitors",
+    "bytes": 470016,
+    "sha256": "2e6aff629b53ee7eb7502344bdc7ac7d5315666e8a4729726fb4fce2b8705b2d",
+    "status": "downloaded"
+  },
+  {
+    "file": "2017_hotels.xls",
+    "url": "https://www.dsec.gov.mo/getAttachment/02c486fc-9756-47fa-b7ed-f117cee8c9d7/E_TUR_PUB_2017_Y_2.aspx",
+    "year": "2017",
+    "kind": "hotels",
+    "bytes": 1062912,
+    "sha256": "5e926e76c690ea340b1c8f9a4dfa3c73bc39698e0485ed73dfd99e5b1440c9b9",
+    "status": "downloaded"
+  },
+  {
+    "file": "mgto2019.pdf",
+    "url": "https://dataplus.macaotourism.gov.mo/document/CHT/Report/GlobalIndicators/2019/1.%20Global%20Indicators%20%202019%20Dec.pdf",
+    "year": "",
+    "kind": "reference",
+    "bytes": 496885,
+    "sha256": "502a7ae657149a15af02740dae0d8f0709b07a0fcbf7e3fe313bde590551ab61",
+    "status": "downloaded"
+  },
+  {
+    "file": "yearbook2024.pdf",
+    "url": "https://yearbook.gcs.gov.mo/uploads/yearbook_pdf/2024/myb2024eAP19.pdf",
+    "status": "failed",
+    "error": "HTTP Error 404: "
+  },
+  {
+    "file": "hotel2019.html",
+    "url": "https://www.gov.mo/en/news/122553/",
+    "year": "",
+    "kind": "reference",
+    "bytes": 80042,
+    "sha256": "287a2cc6ff3df35c47466e64a681b9a7cc922c58848bbf94b803781ddda8d395",
+    "status": "downloaded"
+  },
+  {
+    "file": "hotel2022.html",
+    "url": "https://www.gov.mo/en/news/292379/",
+    "year": "",
+    "kind": "reference",
+    "bytes": 79275,
+    "sha256": "24a3e8ac7933d55db5ac8b83650a625b5ee4c6c2021148f9782d7ba93562095c",
+    "status": "downloaded"
+  },
+  {
+    "file": "visitors2025.html",
+    "url": "https://www.gcs.gov.mo/news/detail/en/N26AWC98hd",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "file": "hotel2025.html",
+    "url": "https://www.gcs.gov.mo/news/detail/en/N26AdtwWFB",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

@@ -1,0 +1,4 @@
+﻿period,n,pearson,spearman,x,y
+baseline,36,0.714709087203997,0.7465877889625974,monthly visitor arrivals,monthly occupancy percent
+disruption,36,0.7698146704970452,0.8127172161546066,monthly visitor arrivals,monthly occupancy percent
+recovery,36,0.9134737478322734,0.8760703908977383,monthly visitor arrivals,monthly occupancy percent

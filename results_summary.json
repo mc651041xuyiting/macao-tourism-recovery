@@ -1,0 +1,431 @@
+{
+  "data_sha256": "eee999c7dd8d7106ce0d9cd06d7a9db37e0766c7329b1edc460e05cf3a2132df",
+  "months": 108,
+  "period_scale": [
+    {
+      "metric": "arrivals",
+      "baseline_mean_annual": 35940116.666666664,
+      "recovery_mean_annual": 34403671.0,
+      "change_pct": -4.275015801747994,
+      "recovery_2023_pct": -21.499968234196977,
+      "recovery_2024_pct": -2.814311027556482,
+      "recovery_2025_pct": 11.489231856509473
+    },
+    {
+      "metric": "same_day",
+      "baseline_mean_annual": 17813287.333333332,
+      "recovery_mean_annual": 18798533.0,
+      "change_pct": 5.530959267821478,
+      "recovery_2023_pct": -21.486844408393114,
+      "recovery_2024_pct": 6.015704157319868,
+      "recovery_2025_pct": 32.06401805453765
+    },
+    {
+      "metric": "overnight",
+      "baseline_mean_annual": 18126829.333333332,
+      "recovery_mean_annual": 15605138.0,
+      "change_pct": -13.911375712553365,
+      "recovery_2023_pct": -21.512865055569186,
+      "recovery_2024_pct": -11.491592352021552,
+      "recovery_2025_pct": -8.729669730069356
+    },
+    {
+      "metric": "guests",
+      "baseline_mean_annual": 13737829.666666666,
+      "recovery_mean_annual": 14183328.666666666,
+      "change_pct": 3.2428630344788267,
+      "recovery_2023_pct": -1.2379660455342667,
+      "recovery_2024_pct": 4.982747274806076,
+      "recovery_2025_pct": 5.983807874164704
+    }
+  ],
+  "composition": [
+    {
+      "period": "baseline",
+      "arrivals": 107820350.0,
+      "same_day": 53439862.0,
+      "overnight": 54380488.0,
+      "same_day_share_pct": 49.56379941263407
+    },
+    {
+      "period": "disruption",
+      "arrivals": 19303130.0,
+      "same_day": 10300265.0,
+      "overnight": 9002865.0,
+      "same_day_share_pct": 53.36059488797931
+    },
+    {
+      "period": "recovery",
+      "arrivals": 103211013.0,
+      "same_day": 56395599.0,
+      "overnight": 46815414.0,
+      "same_day_share_pct": 54.64106722797111
+    }
+  ],
+  "monthly_profile": [
+    {
+      "metric": "arrivals",
+      "baseline_peak": 8,
+      "recovery_peak": 8,
+      "baseline_trough": 9,
+      "recovery_trough": 1,
+      "baseline_range_pp": 1.8984952291110035,
+      "recovery_range_pp": 3.3852366763954143,
+      "largest_gain_month": 8,
+      "largest_gain_pp": 1.6377400580878554,
+      "largest_loss_month": 1,
+      "largest_loss_pp": -0.973518816137628,
+      "profile_pearson": 0.7876035048706096
+    },
+    {
+      "metric": "same_day",
+      "baseline_peak": 2,
+      "recovery_peak": 8,
+      "baseline_trough": 9,
+      "recovery_trough": 1,
+      "baseline_range_pp": 2.388431386748417,
+      "recovery_range_pp": 4.110401602629613,
+      "largest_gain_month": 8,
+      "largest_gain_pp": 2.1222346120723863,
+      "largest_loss_month": 1,
+      "largest_loss_pp": -1.51723092668996,
+      "profile_pearson": 0.6170444909019694
+    },
+    {
+      "metric": "overnight",
+      "baseline_peak": 8,
+      "recovery_peak": 8,
+      "baseline_trough": 2,
+      "recovery_trough": 2,
+      "baseline_range_pp": 1.6724929787712925,
+      "recovery_range_pp": 2.8992479281037173,
+      "largest_gain_month": 8,
+      "largest_gain_pp": 1.1046484901524565,
+      "largest_loss_month": 3,
+      "largest_loss_pp": -0.4875657644139695,
+      "profile_pearson": 0.9146257813848555
+    },
+    {
+      "metric": "guests",
+      "baseline_peak": 7,
+      "recovery_peak": 8,
+      "baseline_trough": 2,
+      "recovery_trough": 2,
+      "baseline_range_pp": 1.4477399861093927,
+      "recovery_range_pp": 1.5930837995806355,
+      "largest_gain_month": 8,
+      "largest_gain_pp": 0.3500438921662319,
+      "largest_loss_month": 1,
+      "largest_loss_pp": -0.3453766213234353,
+      "profile_pearson": 0.9236055977391958
+    }
+  ],
+  "associations": [
+    {
+      "y": "guests",
+      "x": "arrivals",
+      "n": 36,
+      "raw_pearson": 0.7891133926300691,
+      "raw_spearman": 0.6725868725868727,
+      "calendar_demeaned_pearson": 0.7486225547006937,
+      "calendar_demeaned_spearman": 0.5868725868725869
+    },
+    {
+      "y": "guests",
+      "x": "overnight",
+      "n": 36,
+      "raw_pearson": 0.9206508696852562,
+      "raw_spearman": 0.8947232947232949,
+      "calendar_demeaned_pearson": 0.9311918543166138,
+      "calendar_demeaned_spearman": 0.8005148005148005
+    },
+    {
+      "y": "occupancy_pct",
+      "x": "arrivals",
+      "n": 36,
+      "raw_pearson": 0.9134737478322734,
+      "raw_spearman": 0.8760703908977383,
+      "calendar_demeaned_pearson": 0.921633388308142,
+      "calendar_demeaned_spearman": 0.8911770402648495
+    },
+    {
+      "y": "occupancy_pct",
+      "x": "overnight",
+      "n": 36,
+      "raw_pearson": 0.861392986336135,
+      "raw_spearman": 0.7971416505067456,
+      "calendar_demeaned_pearson": 0.8507909137768035,
+      "calendar_demeaned_spearman": 0.8369907990817902
+    }
+  ],
+  "occupancy_same_month_gaps_pp": [
+    {
+      "month": 1,
+      "difference": -5.933333333333337
+    },
+    {
+      "month": 2,
+      "difference": -5.400000000000006
+    },
+    {
+      "month": 3,
+      "difference": -4.200000000000003
+    },
+    {
+      "month": 4,
+      "difference": -6.166666666666671
+    },
+    {
+      "month": 5,
+      "difference": -4.76666666666668
+    },
+    {
+      "month": 6,
+      "difference": -3.0999999999999943
+    },
+    {
+      "month": 7,
+      "difference": -2.066666666666663
+    },
+    {
+      "month": 8,
+      "difference": -0.6666666666666714
+    },
+    {
+      "month": 9,
+      "difference": -3.5333333333333314
+    },
+    {
+      "month": 10,
+      "difference": -2.333333333333343
+    },
+    {
+      "month": 11,
+      "difference": -4.800000000000011
+    },
+    {
+      "month": 12,
+      "difference": -5.0
+    }
+  ],
+  "baseline_sign_changes": {
+    "arrivals": 3,
+    "guests": 2,
+    "occupancy_pct": 0,
+    "overnight": 0,
+    "same_day": 4
+  },
+  "january_february": [
+    {
+      "metric": "arrivals",
+      "baseline_janfeb": 6051490.333333333,
+      "recovery_janfeb": 5313469.666666667,
+      "change_pct": -12.195684468029933
+    },
+    {
+      "metric": "same_day",
+      "baseline_janfeb": 3176248.0,
+      "recovery_janfeb": 2907584.3333333335,
+      "change_pct": -8.458522970078741
+    },
+    {
+      "metric": "overnight",
+      "baseline_janfeb": 2875242.3333333335,
+      "recovery_janfeb": 2405885.3333333335,
+      "change_pct": -16.324084914813554
+    },
+    {
+      "metric": "guests",
+      "baseline_janfeb": 2176760.6666666665,
+      "recovery_janfeb": 2214220.6666666665,
+      "change_pct": 1.7209057740538602
+    }
+  ],
+  "annual": [
+    {
+      "year": 2017,
+      "arrivals": 32610506.0,
+      "same_day": 15355668.0,
+      "overnight": 17254838.0,
+      "guests": 13155173.0,
+      "same_day_share_pct": 47.08810099420107,
+      "monthly_occupancy_mean_pct": 87.15833333333335
+    },
+    {
+      "year": 2018,
+      "arrivals": 35803663.0,
+      "same_day": 17310712.0,
+      "overnight": 18492951.0,
+      "guests": 13955891.0,
+      "same_day_share_pct": 48.34899714032053,
+      "monthly_occupancy_mean_pct": 91.03333333333335
+    },
+    {
+      "year": 2019,
+      "arrivals": 39406181.0,
+      "same_day": 20773482.0,
+      "overnight": 18632699.0,
+      "guests": 14102425.0,
+      "same_day_share_pct": 52.716303566691735,
+      "monthly_occupancy_mean_pct": 90.79166666666667
+    },
+    {
+      "year": 2020,
+      "arrivals": 5896848.0,
+      "same_day": 3074811.0,
+      "overnight": 2822037.0,
+      "guests": 3874203.0,
+      "same_day_share_pct": 52.143297571855335,
+      "monthly_occupancy_mean_pct": 27.883333333333336
+    },
+    {
+      "year": 2021,
+      "arrivals": 7705943.0,
+      "same_day": 4009143.0,
+      "overnight": 3696800.0,
+      "guests": 6624621.0,
+      "same_day_share_pct": 52.026637103336995,
+      "monthly_occupancy_mean_pct": 49.84166666666667
+    },
+    {
+      "year": 2022,
+      "arrivals": 5700339.0,
+      "same_day": 3216311.0,
+      "overnight": 2484028.0,
+      "guests": 5114733.0,
+      "same_day_share_pct": 56.423153079141436,
+      "monthly_occupancy_mean_pct": 38.458333333333336
+    },
+    {
+      "year": 2023,
+      "arrivals": 28213003.0,
+      "same_day": 13985774.0,
+      "overnight": 14227229.0,
+      "guests": 13567760.0,
+      "same_day_share_pct": 49.5720856088946,
+      "monthly_occupancy_mean_pct": 81.20833333333333
+    },
+    {
+      "year": 2024,
+      "arrivals": 34928650.0,
+      "same_day": 18884882.0,
+      "overnight": 16043768.0,
+      "guests": 14422351.0,
+      "same_day_share_pct": 54.06702520710076,
+      "monthly_occupancy_mean_pct": 86.35000000000001
+    },
+    {
+      "year": 2025,
+      "arrivals": 40069360.0,
+      "same_day": 23524943.0,
+      "overnight": 16544417.0,
+      "guests": 14559875.0,
+      "same_day_share_pct": 58.7105534004037,
+      "monthly_occupancy_mean_pct": 89.43333333333334
+    }
+  ],
+  "endpoint": [
+    {
+      "metric": "arrivals",
+      "baseline_year": 2019,
+      "comparison_year": 2025,
+      "baseline_value": 39406181.0,
+      "comparison_value": 40069360.0,
+      "absolute_change": 663179.0,
+      "change_pct": 1.6829314162668974,
+      "unit": "visitor trips"
+    },
+    {
+      "metric": "same_day",
+      "baseline_year": 2019,
+      "comparison_year": 2025,
+      "baseline_value": 20773482.0,
+      "comparison_value": 23524943.0,
+      "absolute_change": 2751461.0,
+      "change_pct": 13.24506406773789,
+      "unit": "visitor trips"
+    },
+    {
+      "metric": "overnight",
+      "baseline_year": 2019,
+      "comparison_year": 2025,
+      "baseline_value": 18632699.0,
+      "comparison_value": 16544417.0,
+      "absolute_change": -2088282.0,
+      "change_pct": -11.20761946511345,
+      "unit": "visitor trips"
+    },
+    {
+      "metric": "guests",
+      "baseline_year": 2019,
+      "comparison_year": 2025,
+      "baseline_value": 14102425.0,
+      "comparison_value": 14559875.0,
+      "absolute_change": 457450.0,
+      "change_pct": 3.2437683589878974,
+      "unit": "registrations"
+    },
+    {
+      "metric": "occupancy_pct",
+      "baseline_year": 2019,
+      "comparison_year": 2025,
+      "baseline_value": 90.8,
+      "comparison_value": 89.4,
+      "absolute_change": -1.3999999999999915,
+      "change_pct": NaN,
+      "unit": "percentage points for change"
+    }
+  ],
+  "three_period_associations": [
+    {
+      "period": "baseline",
+      "n": 36,
+      "pearson": 0.714709087203997,
+      "spearman": 0.7465877889625974,
+      "x": "monthly visitor arrivals",
+      "y": "monthly occupancy percent"
+    },
+    {
+      "period": "disruption",
+      "n": 36,
+      "pearson": 0.7698146704970452,
+      "spearman": 0.8127172161546066,
+      "x": "monthly visitor arrivals",
+      "y": "monthly occupancy percent"
+    },
+    {
+      "period": "recovery",
+      "n": 36,
+      "pearson": 0.9134737478322734,
+      "spearman": 0.8760703908977383,
+      "x": "monthly visitor arrivals",
+      "y": "monthly occupancy percent"
+    }
+  ],
+  "mice_supplement": [
+    {
+      "x": "events",
+      "y": "overnight",
+      "n": 12,
+      "spearman": 0.1188811188811189
+    },
+    {
+      "x": "events",
+      "y": "guests",
+      "n": 12,
+      "spearman": 0.1328671328671329
+    },
+    {
+      "x": "events",
+      "y": "arrivals",
+      "n": 12,
+      "spearman": 0.6713286713286714
+    },
+    {
+      "x": "participants",
+      "y": "overnight",
+      "n": 12,
+      "spearman": 0.5384615384615385
+    }
+  ]
+}
